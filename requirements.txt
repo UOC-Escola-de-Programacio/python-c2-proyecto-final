@@ -1,0 +1,16 @@
+Django>=5.2,<5.3
+plotly>=7.0
+pandas>=2.2
+
+# Dependencias de desarrollo y para ejecutar la suite de pruebas
+pytest>=8.0
+pytest-django>=4.9
+
+# Opcional: solo necesario para las utilidades de análisis geoespacial de
+# realista/geo_utils.py (ver README, apartado "Para ir más allá").
+# geopandas>=1.0
+
+# Opcional: solo necesario para desplegar con Docker/Docker Compose
+# (ver README, apartado "Despliegue con Docker").
+# gunicorn>=23.0
+# psycopg[binary]>=3.1
